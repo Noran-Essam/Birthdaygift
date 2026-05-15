@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>For Mohamed ❤️</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f5efe8;
+overflow:hidden;
+color:#4b3d35;
+}
+
+.page{
+width:100%;
+height:100vh;
+display:none;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+padding:30px;
+text-align:center;
+position:absolute;
+top:0;
+left:0;
+background:linear-gradient(to bottom,#f8f3ee,#eee2d7);
+animation:fade 1s ease;
+}
+
+.active{
+display:flex;
+}
+
+h1{
+font-size:42px;
+margin-bottom:15px;
+font-weight:600;
+}
+
+p{
+font-size:18px;
+line-height:1.9;
+max-width:750px;
+}
+
+button{
+margin-top:35px;
+padding:14px 35px;
+border:none;
+border-radius:40px;
+background:#d9c2ad;
+color:#fff;
+font-size:16px;
+cursor:pointer;
+transition:.3s;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+button:hover{
+transform:scale(1.05);
+background:#c9ad95;
+}
+
+@keyframes fade{
+from{opacity:0;transform:translateY(20px)}
+to{opacity:1;transform:translateY(0)}
+}
+
+.memories{
+display:flex;
+gap:20px;
+margin-top:40px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.memories img{
+width:220px;
+height:300px;
+object-fit:cover;
+border-radius:20px;
+background:white;
+padding:10px;
+box-shadow:0 10px 25px rgba(0,0,0,.1);
+transform:rotate(-2deg);
+transition:.4s;
+}
+
+.memories img:hover{
+transform:scale(1.04) rotate(0deg);
+}
+
+.quiz-box{
+background:white;
+padding:30px;
+border-radius:25px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+max-width:700px;
+}
+
+.quiz-box h2{
+margin-bottom:15px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+margin-top:40px;
+width:100%;
+max-width:900px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:25px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+font-size:17px;
+line-height:1.8;
+}
+
+.long-message{
+max-width:850px;
+text-align:center;
+overflow-y:auto;
+padding-right:10px;
+}
+
+.long-message p{
+margin-bottom:18px;
+}
+
+.final h1{
+font-size:48px;
+}
+
+.date{
+margin-top:20px;
+font-size:20px;
+letter-spacing:4px;
+}
+
+.stars{
+position:absolute;
+width:100%;
+height:100%;
+top:0;
+left:0;
+pointer-events:none;
+background-image:radial-gradient(#ffffffaa 1px, transparent 1px);
+background-size:40px 40px;
+animation:move 15s linear infinite;
+opacity:.4;
+}
+
+@keyframes move{
+from{transform:translateY(0)}
+to{transform:translateY(-40px)}
+}
+
+@media(max-width:768px){
+body{
+overflow:auto;
+}
+
+.page{
+padding:25px 18px;
+height:auto;
+min-height:100vh;
+}
+
+h1{
+font-size:32px;
+}
+
+p{
+font-size:16px;
+}
+
+.memories img{
+width:170px;
+height:240px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<audio autoplay loop>
+<source src="song.mp3" type="audio/mpeg">
+</audio>
+
+<div class="stars"></div>
+
+<!-- PAGE 1 -->
+<section class="page active">
+<h1>For mohamed❤️</h1>
+<p>A little thing made with love</p>
+<button onclick="nextPage()">Open your gift</button>
+</section>
+
+<!-- PAGE 2 -->
+<section class="page">
+<h1></h1>
+<p>كل تفصيلة هنا معمولة مخصوص عشانك🤍</p>
+<button onclick="nextPage()">Next</button>
+</section>
+
+<!-- PAGE 3 -->
+<section class="page">
+<h1>Memories</h1>
+<p>كل صورة هنا فيها ذكرى بحب أرجعلها🤍</p>
+
+<div class="memories">
+<img src="photo1.jpg">
+<img src="photo2.jpg">
+<img src="photo3.jpg">
+<img src="photo4.jpg">
+<img src="photo5.jpg">
+<img src="photo6.jpg">
+</div>
+
+<button onclick="nextPage()">Next</button>
+</section>
+
+<!-- PAGE 4 QUIZ -->
+<section class="page">
+<div class="quiz-box">
+<h2>How well do you know me? 👀</h2>
+
+<p><b>مين بيزعل الأول؟</b><br>نوران</p>
+<br>
+<p><b>أول مكان خرجناه؟</b><br>سمره</p>
+<br>
+<p><b>أنا لما أكون مضايقة بحب منك إيه؟</b><br>اهتمام و مناقشه و تسمعني</p>
+<br>
+<p><b>مين عنيد أكتر؟</b><br>محمد 😭</p>
+
+<p style="margin-top:25px;">
+You know me pretty well… but I still have more memories to make with you 🤍
+</p>
+</div>
+
+<button onclick="nextPage()">Next</button>
+</section>
+
+<!-- PAGE 5 -->
+<section class="page">
+<h1>Things I Love About You 🤍</h1>
+
+<div class="cards">
+<div class="card">بحب إنك بتحاول عشاني مهما كانت الظروف</div>
+<div class="card">بحب ضحكتك اللي بتهوّن عليا الدنيا</div>
+<div class="card">بحب طريقتك في الاهتمام بالتفاصيل الصغيرة</div>
+<div class="card">بحب طيبة قلبك</div>
+<div class="card">بحب إنك بتسمعني فعلًا</div>
+<div class="card">بحب إني دايمًا اختيارك الأول</div>
+<div class="card">بحب حبك للبيت… ليا… ولـ تيم 🤍</div>
+<div class="card">وبحب إنك… محمد</div>
+</div>
+
+<button onclick="nextPage()">Next</button>
+</section>
+
+<!-- PAGE 6 -->
+<section class="page">
+<h1></h1>
+<p>
+في وسط كل حاجة متغيرة…<br>
+أنت الشيء الثابت 🤍
+</p>
+<button onclick="nextPage()">Next</button>
+</section>
+
+<!-- PAGE 7 -->
+<section class="page">
+<p style="max-width:700px; font-size:22px; line-height:2;">
+يمكن معرفش أوصف كل اللي جوايا…<br>
+بس وجودك فرق معايا أكتر مما تتخيل<br>
+وأتمنى أفضل دايمًا المكان اللي ترتاح فيه 🤍
+</p>
+<button onclick="nextPage()">Next</button>
+</section>
+
+<!-- PAGE 8 LONG MESSAGE -->
+<section class="page">
+<div class="long-message">
+<p>
+كل سنة وأنت حبيبي، وصاحبي، وأقرب حد لقلبي 🤍
+</p>
+
+<p>
+يمكن معرفش أوصف كل اللي جوايا ناحيتك، بس أنا فعلًا ممتنة إن ربنا كتب إنك تكون في حياتي، ومهما حصل أو اتغير هيفضل ليك مكان مختلف جوايا.
+</p>
+
+<p>
+من أول يوم شوفتك فيه وأنا شوفت فيك حاجة مريحة وقريبة لقلبي، ومع الوقت بقيت جزء من كل تفصيلة في يومي، من الحاجات اللي بفرح بيها للحاجات اللي بتوجعني، وبقيت الشخص اللي أول ما يحصل أي حاجة ببقى عايزة أحكيله.
+</p>
+
+<p>
+أنا بجد بتمنى من قلبي السنة دي تكون أهدى عليك، وأريح لقلبك، وتلاقي فيها نفسك وتبقى مرتاح وفرحان من جواك.
+نفسي أشوفك مبسوط، ناجح، خفيف، ومرتاح البال، وتحقق كل حاجة نفسك فيها.
+</p>
+
+<p>
+وبجد مهما قولت مش هعرف أوصف قد إيه أنا شايفة إن تيم محظوظ إنك هتكون أبوه 🤍
+حاسه إنه هيحبك جدًا وهيبقى فخور بيك جدًا، زي ما أنا دايمًا فخورة بيك.
+</p>
+
+<p>
+وأنا؟
+أنا بحبك جدًا… أكتر مما بعرف أوصف بالكلام.
+ووِحشتني، ووحشني وجودك وكلامك وتفاصيلك الصغيرة كلها.
+</p>
+
+<p>
+يارب أفضل أشوفك بخير، وضحكتك مرتاحة، وقلبك مطمن.
+وكل سنة وأنت أجمل حاجة حصلتلي 🤍
+</p>
+</div>
+
+<button onclick="nextPage()">Next 🤍</button>
+</section>
+
+<!-- PAGE 9 FINAL -->
+<section class="page final">
+<h1>Happy birthday to my favorite person🤍</h1>
+<p class="date">25 / 5</p>
+</section>
+
+<script>
+let currentPage = 0;
+const pages = document.querySelectorAll('.page');
+
+function nextPage(){
+pages[currentPage].classList.remove('active');
+currentPage++;
+pages[currentPage].classList.add('active');
+}
+</script>
+
+</body>
+</html>
